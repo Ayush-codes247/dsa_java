@@ -1,0 +1,8 @@
+1. Identify if you can break down the problem into smaller problems.
+2. Write the recurrence relation if needed.
+3. Draw the recursion tree.
+3. About the tree : 
+                A. See the flow of function , how they are getting in stack.
+                B. Identify and focus on left tree calls and right tree calls.
+4. See how the values are returned at evry step.
+5. See where the function call will come out. And in the end you will come out of main.

@@ -1,0 +1,52 @@
+A binary search tree is made up of three things : Int value , node left and node right.
+Every node has : A child or A parent , may have a sibling.
+
+Parent : Any node connected to multiple nodes in a downward flowing chain is the parent of those nodes.
+Child : A node which is connected to another node going upward in the chain is the child.
+
+A parent has can have multiple children nodes but A child only has one parent node.
+
+Size of the binary tree is given by the total number of nodes in the tree.
+
+Edge : Two nodes are connected by a line called edge.
+
+height : Maximum number of edges between a node and a leaf node.
+
+Leaf nodes are the bottom most nodes in a tree.
+
+Level : Level is given by the difference of height of root and height of the node.
+The level of root is always zero.
+Level = Height of root - Height of node.
+
+Types of Binary Tree :
+(i) Complete Binary Tree : All levels except the bottom most must be full.
+                           The bottom most level is filled from left to right.
+                           The bottom may or may not be completely filled.
+
+(ii) Full/Strict Binary Tree : Either zero or two children.
+
+(iii) Perfect Binary Tree : All the internal nodes have two children
+                            All the leaf nodes are on the same level.
+                            All the levels are full.
+
+(iv) Height Balanced Tree : Avg height O(logN)
+
+(v) Skewed Binary Tree : Every node has only one child.(Like linked lists. O(n) height.)
+
+(vi) Ordered Binary Tree : Every node must have some property.
+
+(vii) Balance Binary Tree : For every node in a tree, the height difference of left and right subtree should be less that or equal to 1.
+********************* SOME USEFUL PROPERTIES *********************************
+
+(i) In a Perfect Binary Tree of height H , The total number of nodes(n) = 2^H+1 - 1.
+                                           The total number of leaf nodes(l) = 2^H.
+                                           The total number of internal nodes = n - l.
+    Given N is the number of leaves , The minimum amount of levels = log(N) + 1.
+    Given N is the number of nodes , The minimum amount of levels = log(N+1).
+
+
+********************* AVL TREES *********************************
+Algo:
+# Insert the node normally
+# Start from the node and go up, checking at each node whether the tree is balanced. Find the node that makes the tree unbalanced. Bottom up
+# Use one of the four cases.
